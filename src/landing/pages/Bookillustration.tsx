@@ -3,21 +3,23 @@ import { MotionConfig } from "framer-motion";
 
 import "../picasso-landing/picasso-landing.css";
 import { ModalContext } from "../picasso-landing/components/ModalContext";
-import Navbar from "../picasso-landing/components/Navbar";
-import Hero from "../picasso-landing/components/Hero";
-import StorySection from "../picasso-landing/components/StorySection";
-import TrustSection from "../picasso-landing/components/TrustSection";
-import PortfolioCarousel from "../picasso-landing/components/PortfolioCarousel";
-import AuthorsGrid from "../picasso-landing/components/AuthorsGrid";
-import VideoReviews from "../picasso-landing/components/VideoReviews";
-import Services from "../picasso-landing/components/Services";
-import Inspire from "../picasso-landing/components/Inspire";
-import Process from "../picasso-landing/components/Process";
-import Testimonials from "../picasso-landing/components/Testimonials";
-import Footer from "../picasso-landing/components/Footer";
+import Navbar from "../picasso-landing/components/Children-Book-Illustration/Navbar";
+import Hero from "../picasso-landing/components/Children-Book-Illustration/Hero";
+import StorySection from "../picasso-landing/components/Children-Book-Illustration/StorySection";
+import TrustSection from "../picasso-landing/components/Children-Book-Illustration/TrustSection";
+import PortfolioCarousel from "../picasso-landing/components/Children-Book-Illustration/PortfolioCarousel";
+import AuthorsGrid from "../picasso-landing/components/Children-Book-Illustration/AuthorsGrid";
+import VideoReviews from "../picasso-landing/components/Children-Book-Illustration/VideoReviews";
+import Services from "../picasso-landing/components/Children-Book-Illustration/Services";
+import Inspire from "../picasso-landing/components/Children-Book-Illustration/Inspire";
+import Process from "../picasso-landing/components/Children-Book-Illustration/Process";
+import Testimonials from "../picasso-landing/components/Children-Book-Illustration/Testimonials";
+import Footer from "../picasso-landing/components/Children-Book-Illustration/Footer";
 import PromoModal from "../picasso-landing/components/PromoModal";
+import StickyCTA from "../picasso-landing/components/StickyCTA";
+import LiveChat from "@/component/Integrations/LiveChat";
 
-const AUTO_OPEN_MS = 20_000; // coupon popup opens after 20 seconds, like the original
+const AUTO_OPEN_MS = 20_000; 
 
 export default function Bookillustration() {
   const [modalOpen, setModalOpen] = useState(false);
@@ -38,6 +40,7 @@ export default function Bookillustration() {
     <MotionConfig reducedMotion="user">
       <ModalContext.Provider value={{ openModal }}>
         <div className="pb-landing">
+          <LiveChat />
           <Navbar />
           <main>
             <Hero />
@@ -52,6 +55,7 @@ export default function Bookillustration() {
             <Testimonials />
           </main>
           <Footer />
+          <StickyCTA />
           <PromoModal open={modalOpen} onClose={closeModal} />
         </div>
       </ModalContext.Provider>

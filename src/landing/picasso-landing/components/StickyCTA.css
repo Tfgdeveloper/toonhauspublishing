@@ -1,0 +1,53 @@
+.sticky-cta-spacer {
+    height: 72px;
+}
+
+.sticky-cta {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 900;
+    background: #70167e;
+    box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.25);
+    padding-bottom: env(safe-area-inset-bottom);
+}
+
+.sticky-cta__btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 72px;
+    margin: 0;
+    border: 0;
+    background: transparent;
+    color: #fff;
+    font-family: "Poppins", sans-serif;
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: 0.01em;
+    text-transform: uppercase;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background 0.2s ease, letter-spacing 0.2s ease;
+}
+
+.sticky-cta__btn:hover,
+.sticky-cta__btn:focus-visible {
+    background: #1c1c1c;
+    letter-spacing: 0.04em;
+    outline: none;
+}
+
+@media (max-width: 768px) {
+
+    .sticky-cta-spacer,
+    .sticky-cta__btn {
+        height: 58px;
+    }
+
+    .sticky-cta__btn {
+        font-size: 16px;
+    }
+}

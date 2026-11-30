@@ -11,6 +11,7 @@ import { PrivacyPolicyPage, RefundPolicyPage, TermsAndConditionsPage } from "./p
 import Bookillustration from "./landing/pages/Bookillustration";
 import Bookpublishing from "./landing/pages/Bookpublishing";
 import ThankYou from "./pages/Thankyou";
+import ChildrenBook from "./landing/pages/Childrenbook";
 
 export default function App() {
   return (
@@ -31,7 +32,8 @@ export default function App() {
         <Route path="/thank-you" element={<ThankYou/>} />
         
       </Route>
-      <Route path="/book-illustration" element={<Bookillustration/>} />
+      <Route path="/children-book-illustration" element={<Bookillustration/>} />
+      <Route path="/children-book" element={<ChildrenBook/>} />
       <Route path="/book-publishing" element={<Bookpublishing/>} />
     </Routes>
   );

@@ -130,7 +130,7 @@ export default function PromoModal({ open, onClose }: Props) {
                 <div>
                   <div className="mb-2 mt-4">
                     <h3 id="promo-title" className="pb-montserrat text-xl font-extrabold text-black">
-                      Activate Your Book Publishing Coupon To Avail 33% Discount!
+                      Activate Your Book Publishing Coupon To Avail 50% Discount!
                     </h3>
                     <h2 className="pb-montserrat text-[26px] font-bold uppercase text-black">Limited Coupons Left</h2>
                   </div>
